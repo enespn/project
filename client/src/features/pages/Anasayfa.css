@@ -1,0 +1,57 @@
+.wrapper-anasayfa {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f6f9;
+}
+
+.container-anasayfa {
+  background-color: #ede0d4; 
+  border-radius: 20px;
+  border: 2px solid #a67c52; 
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  padding: 60px 50px;
+  width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+
+.header-anasayfa {
+  font-size: 64px;
+  font-weight: bold;
+  color: #7a1e1e;
+  letter-spacing: 3px;
+}
+
+
+.buttons-anasayfa {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+
+.menu-btn-anasayfa {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #a67c52;
+  background-color: #fffaf3; 
+  color: #3e2723; 
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+
+.menu-btn-anasayfa:hover {
+  background-color: #7a1e1e; 
+  color: white;
+  border-color: #7a1e1e;
+}
